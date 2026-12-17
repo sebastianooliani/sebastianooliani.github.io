@@ -15,4 +15,11 @@
         var active = p[0].replace(/\.html$/, "") === current ? ' class="active"' : "";
         return '<a href="' + p[0] + '"' + active + ">" + p[1] + "</a>";
     }).join("\n");
+
+    // Shared footer, added at the end of every page.
+    document.addEventListener("DOMContentLoaded", function () {
+        var footer = document.createElement("footer");
+        footer.textContent = "© " + new Date().getFullYear() + " Sebastiano Oliani";
+        document.body.appendChild(footer);
+    });
 })();
