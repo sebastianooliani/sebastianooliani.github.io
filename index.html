@@ -4,63 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sebastiano Oliani</title>
+    <meta name="description" content="Robotics engineer in Zürich working on autonomous driving at Embotech. ETH Zürich MSc, with research in robotic manipulation and reinforcement learning.">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sebastiano Oliani">
+    <meta property="og:description" content="Robotics engineer in Zürich working on autonomous driving at Embotech. ETH Zürich MSc, with research in robotic manipulation and reinforcement learning.">
+    <meta property="og:url" content="https://sebastianooliani.github.io/">
+    <meta property="og:image" content="https://sebastianooliani.github.io/images/20231010_AmivContact_482_small.jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-    <a href="index.html" class="active">🏠 Main</a>
-    <a href="education_page.html">🎓 Education</a>
-    <a href="experience_page.html">💼 Experience</a>
-    <a href="works_page.html">🔬 Works</a>
-    <a href="interests_page.html">🎯 Interests</a>
-    <a href="fav_albums.html">🎵 Albums</a>
-    <a href="fav_books.html">📚 Books</a>
-  </nav>
 
-    <div class="container">
+    <nav id="site-nav"></nav>
+    <script src="nav.js"></script>
+
+    <header class="hero">
         <img src="images/20231010_AmivContact_482_small.jpg" alt="Profile Picture" class="profile-pic">
-        <h1>Sebastiano Oliani</h1>
-        <div style="margin-top: 20px;"></div>
-        <a href="https://www.linkedin.com/in/sebastiano-oliani-332a52209/" target="_self" style="text-decoration: none;">
-            <img src="images/linkedin-logo.png" alt="LinkedIn Logo" style="width: 30px; height: 30px; margin-right: 15px;">
-        </a>
-        <a href="https://github.com/sebastianooliani" target="_self" style="text-decoration: none;">
-            <img src="images/github-logo-v2.png" alt="GitHub Logo" style="width: 30px; height: 30px;">
-        </a>
-        <div style="margin-top: 10px;"></div>
-            <a href="mailto:sebastiano.oliani@gmail.com" style="text-decoration: none; color: #0056b3; font-weight: bold;">
-                sebastiano.oliani@gmail.com
-            </a>
-            <br>
-            <a style="font-size: 16px; color: #555;">Current Location: <strong>Zürich, Switzerland</strong></a>
+        <div class="hero-text">
+            <h1>Sebastiano Oliani</h1>
+            <p class="tagline">Autonomous Driving System Test Engineer at <a href="https://www.embotech.com/" target="_blank" rel="noopener">Embotech</a></p>
+            <p class="location">📍 Z&uuml;rich, Switzerland</p>
+            <div class="hero-links">
+                <a class="btn" href="https://www.linkedin.com/in/sebastiano-oliani-332a52209/" target="_blank" rel="noopener"><img src="images/linkedin-logo.png" alt="">LinkedIn</a>
+                <a class="btn" href="https://github.com/sebastianooliani" target="_blank" rel="noopener"><img src="images/github-logo-v2.png" alt="" class="icon-invert">GitHub</a>
+                <a class="btn" href="mailto:sebastiano.oliani@gmail.com">✉️ Email</a>
+            </div>
         </div>
-        
-        <div class="section" style="margin-top: 5px; margin-bottom: 350px;">
-            <h2 class="section-title">About Me</h2>
-            <p>I was born in a small village in the North of <strong>Italy</strong> 
-                (very very small, check <a href="https://www.google.it/maps/place/46020+Carbonara+di+Po+MN/@45.0335496,11.218208,15z/data=!3m1!4b1!4m6!3m5!1s0x477fa06daa459b2d:0x6ec924954b4ade25!8m2!3d45.0377186!4d11.226505!16zL20vMGdqX3I3?hl=it&entry=ttu&g_ep=EgoyMDI1MDQyMy4wIKXMDSoJLDEwMjExNjQwSAFQAw%3D%3D" target="_blank">here</a>), 
-                where I have been living until 19. 
-            Then, I moved to Bologna, where I spent the three years of my Bachelor's.
-            Finally, in September 2022 I left my homecountry and started a Master's Degree at ETH Z&uuml;rich.
-            <br>
-            <br>
-            I am a hard-working and passionate individual with a strong background in engineering.
-            I am particularly captivated by <strong>robotics, artificial intelligence, and control systems.</strong>
-            Even though it is not my cup of tea, I try following the phylosofical and political discussions around aspects and consequences of AI and robotics.
-            My interests are as spread as the field of robotics itself, going from hardware design and manufacturing to control and AI.
-            I have mostly worked on <strong>robotic manipulation</strong>, first using a dexterous robotic hand, and then using a dual-arm setup.
-            <br>After my Master's, I started working at <a href="https://www.embotech.com/" target="_blank">Embotech</a>, a Swiss-based tech startup developing software for Autonomous Driving systems. 
-            <br>
-            <br> I have also completed a six month internship at Hitachi Energy working as a <strong>Data Engineer</strong>. I found the role very interesting, educational and stimulating.
-            <br> 
-            <br>My mother tongue is Italian, but I speak fluently English <i>und ein bisschen Deutsch</i>.
-            <br> 
-            <br>In my free time, I enjoy reading books on a variety of topics, from thriller to science fiction, riding my bike, swimming, and playing music. 
-            I played in a football team for 4 years (interrupted due to an injury), and during high school I was actively involved in the activities of the music school in my town. 
-            I played bass and electic guitar in a pop orchestra, recording two songs in a professional studio.
-            <br>When I moved to Z&uuml;rich, I organized monthly social events for <a href="https://www.sis-zh.com/" target="_blank">"Swiss Italian Society - Zurigo"</a>, the ETH Italian Student Association.
-        </p>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="card prose">
+        <p>I was born in a small village in the North of <strong>Italy</strong> (very very small, check <a href="https://www.google.it/maps/place/46020+Carbonara+di+Po+MN/@45.0335496,11.218208,15z/data=!3m1!4b1!4m6!3m5!1s0x477fa06daa459b2d:0x6ec924954b4ade25!8m2!3d45.0377186!4d11.226505!16zL20vMGdqX3I3?hl=it&entry=ttu&g_ep=EgoyMDI1MDQyMy4wIKXMDSoJLDEwMjExNjQwSAFQAw%3D%3D" target="_blank">here</a>), where I have been living until 19. Then, I moved to Bologna, where I spent the three years of my Bachelor's. Finally, in September 2022 I left my home country and started a Master's Degree at ETH Z&uuml;rich.</p>
+        <p>I am a hard-working and passionate individual with a strong background in engineering. I am particularly captivated by <strong>robotics, artificial intelligence, and control systems.</strong> Even though it is not my cup of tea, I try following the philosophical and political discussions around aspects and consequences of AI and robotics. My interests are as spread as the field of robotics itself, going from hardware design and manufacturing to control and AI. I have mostly worked on <strong>robotic manipulation</strong>, first using a dexterous robotic hand, and then using a dual-arm setup.</p>
+        <p>After my Master's, I started working at <a href="https://www.embotech.com/" target="_blank">Embotech</a>, a Swiss-based tech startup developing software for Autonomous Driving systems.</p>
+        <p>Previously, I completed a six month internship at Hitachi Energy working as a <strong>Data Engineer</strong>. I found the role very interesting, educational and stimulating.</p>
+        <p>My mother tongue is Italian, but I speak English fluently <i>und ein bisschen Deutsch</i>.</p>
+        <p>In my free time, I enjoy reading books on a variety of topics, from thriller to science fiction, riding my bike, swimming, and playing music. I played in a football team for 4 years (interrupted due to an injury), and during high school I was actively involved in the activities of the music school in my town. I played bass and electric guitar in a pop orchestra, recording two songs in a professional studio.</p>
+        <p>When I moved to Z&uuml;rich, I organized monthly social events for <a href="https://www.sis-zh.com/" target="_blank">"Swiss Italian Society - Zurigo"</a>, the ETH Italian Student Association.</p>
         </div>
-    </div>
+    </section>
 </body>
 </html>
