@@ -6,9 +6,7 @@
         ["education_page.html", "🎓 Education"],
         ["experience_page.html", "💼 Experience"],
         ["works_page.html", "🔬 Works"],
-        ["interests_page.html", "🎯 Interests"],
-        ["fav_albums.html", "🎵 Albums"],
-        ["fav_books.html", "📚 Books"]
+        ["personal_page.html", "✨ Personal"]
     ];
     // GitHub Pages serves both "/page.html" and "/page", and "/" for the home page.
     var current = (location.pathname.split("/").pop() || "index").replace(/\.html$/, "");

@@ -701,3 +701,33 @@ h1, h2 {
         margin: 2px;
     }
 }
+
+/* ======================== */
+/* Personal page            */
+/* ======================== */
+
+/* Keep headings visible below the sticky nav when jumping to #interests, #albums, #books */
+.section[id] {
+    scroll-margin-top: 80px;
+}
+
+.page-jump {
+    margin-top: 20px;
+}
+
+.page-jump a {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 6px 14px;
+    border: 1px solid #0056b3;
+    border-radius: 20px;
+    color: #0056b3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.page-jump a:hover {
+    background: #0056b3;
+    color: white;
+}
